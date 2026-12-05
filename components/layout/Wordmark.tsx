@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import Image from 'next/image';
 import { BRAND } from '@/content/site';
 import { cx } from '@/lib/cx';

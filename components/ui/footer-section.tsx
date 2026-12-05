@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { Reveal } from '@/components/ui/Reveal';
 import { Wordmark } from '@/components/layout/Wordmark';
 import { BrandMark } from '@/components/icons/brands';

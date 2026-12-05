@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { RATE_GROUPS } from '@/lib/tax/rate-card';
 
 /**

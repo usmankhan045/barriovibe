@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import type { EditorialKind } from '@/lib/editorial-content';
 import { listAdminContent } from '@/lib/admin/content';
 import { LinkButton, PageHeader, StatusPill, inputClass } from './ui';

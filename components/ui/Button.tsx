@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { cx } from '@/lib/cx';
 import type { ButtonProps } from './contracts';
 

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { TAX_YEARS, DEFAULT_TAX_YEAR_ID } from '@/lib/tax/salary-years';
 import { slabPdfFor } from '@/lib/pdf-files';
 

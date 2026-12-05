@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { Container, Section, SectionHeading, Lead, ChessArt } from '@/components/primitives';
 import { Button } from '@/components/ui/Button';
 import { SERVICE_GROUPS } from '@/content/services';

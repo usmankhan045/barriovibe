@@ -138,6 +138,9 @@ export async function GET() {
     headers: {
       'Content-Type': 'text/plain; charset=utf-8',
       'Cache-Control': 'public, max-age=0, must-revalidate',
+      // Share the public index at the CDN for five minutes so repeat crawler
+      // requests reuse it while editorial changes and scheduled posts appear promptly.
+      'Vercel-CDN-Cache-Control': 'public, s-maxage=300',
     },
   });
 }

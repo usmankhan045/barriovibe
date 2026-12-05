@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { listAdminContent } from '@/lib/admin/content';
 import { LinkButton, PageHeader, Panel, Stat, StatusPill } from './ui';
 

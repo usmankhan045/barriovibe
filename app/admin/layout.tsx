@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { getSession } from '@/lib/admin/session';
 import { logoutAction } from '@/lib/admin/actions';
 import AdminNav from './AdminNav';

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 
 export const inputClass =
   'w-full rounded-xl border border-silver-300 bg-white px-3.5 py-2.5 text-sm text-ink outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100';

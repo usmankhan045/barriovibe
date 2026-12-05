@@ -24,7 +24,7 @@ import { FaqAccordion } from '@/components/sections/FaqList';
 import { Icon, ICON_NAMES } from '@/components/icons';
 import { ART } from '@/lib/art';
 import { TOKENS } from '@/lib/tokens';
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { PILLARS } from '@/content/pillars';
 import { DIFFERENTIATORS, PROCESS } from '@/content/differentiators';
 import { pillarHref } from '@/content/services';

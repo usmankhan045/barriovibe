@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { Container } from '@/components/primitives';
 import { Icon } from '@/components/icons';
 import { Wordmark } from './Wordmark';

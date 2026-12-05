@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/ui/Link';
 import { Container, Section, SectionHeading, Eyebrow } from '@/components/primitives';
 import { Icon } from '@/components/icons';
 import { Reveal } from '@/components/ui/Reveal';

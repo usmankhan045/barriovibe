@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { Icon } from "@/components/icons";
 import type { GuideSection } from "@/content/guides";
 import { TOOLS, toolHref } from "@/content/tools";

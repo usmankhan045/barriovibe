@@ -164,7 +164,7 @@ export async function saveContentAction(
       publishedAt,
       data,
     });
-    revalidateEditorial();
+    revalidateEditorial(value.kind);
     return { ok: true };
   } catch (error) {
     return { error: error instanceof Error ? error.message : 'Could not save content.' };
@@ -192,14 +192,12 @@ export async function archiveContentAction(formData: FormData): Promise<void> {
   } else {
     await deleteEditorialRow(sourceKey, kind);
   }
-  revalidateEditorial();
+  revalidateEditorial(kind);
   redirect(kind === 'guide' ? '/admin/guides?archived=1' : '/admin/articles?archived=1');
 }
 
-function revalidateEditorial(): void {
-  revalidatePath('/');
-  revalidatePath('/guides', 'layout');
-  revalidatePath('/blog', 'layout');
+function revalidateEditorial(kind: EditorialKind): void {
+  revalidatePath(kind === 'guide' ? '/guides' : '/blog', 'layout');
   revalidatePath('/admin', 'layout');
   revalidatePath('/sitemap.xml');
 }
